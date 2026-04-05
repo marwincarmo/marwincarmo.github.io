@@ -233,6 +233,10 @@ blockquote {
   border-radius: 2px;
 }
 
+/* Center subtitle on about/index page */
+.quarto-about-jolla .about-entity .about-subtitle {
+  text-align: center;
+}
 
 /*
 .sidebar nav[role=doc-toc] ul {
