@@ -1,0 +1,32 @@
+{
+  "index.qmd": {
+    "index.html": "ddb757ab"
+  },
+  "about.qmd": {
+    "about.html": "a52b671a"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "a7687d40"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "433222fa"
+  },
+  "posts/2021-11-04-simulating-regression-artifact/index.qmd": {
+    "index.html": "0b2ccb17"
+  },
+  "posts/2021-12-20-model-selection-bias/index.qmd": {
+    "index.html": "02f25c69"
+  },
+  "posts/index.qmd": {
+    "index.html": "4d1bb413"
+  },
+  "projects/index.qmd": {
+    "index.html": "451fbd9f"
+  },
+  "research/index.qmd": {
+    "index.html": "01c39982"
+  },
+  "research/presentations.qmd": {
+    "presentations.html": "9f9bd3ff"
+  }
+}

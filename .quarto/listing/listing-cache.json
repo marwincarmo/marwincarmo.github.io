@@ -1,0 +1,21 @@
+{
+  "listingMap": {
+    "posts/index.qmd": [
+      "**/*/index.qmd"
+    ],
+    "projects/index.qmd": [
+      "projects.yml"
+    ],
+    "research/index.qmd": [
+      "articles.yml",
+      "preprints.yml",
+      "chapters.yml"
+    ],
+    "research/presentations.qmd": [
+      "pres_2025.yml",
+      "pres_2024.yml",
+      "pres_2022.yml",
+      "pres_2021.yml"
+    ]
+  }
+}

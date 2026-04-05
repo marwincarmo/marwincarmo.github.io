@@ -1,0 +1,12 @@
+{
+  "hash": "2298bbc253046eff6046672e178151e0",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: <p class=\"center-text\">Blog Posts</p>\nauthor: \"\"\n#comments: false\nlisting:\n  contents: \"**/*/index.qmd\"\n  sort: \"date desc\"\n  type: \"default\"\n  date-format: \"iso\"\n  fields: [date, title, subtitle, author]\n  page-size: 36\n  template: blog-listing.ejs\npage-layout: full\ntitle-block-banner: false\ntoc: true\n# format:\n#   html:\n#     css: blog.css\n\n---\n\n```{css, echo=FALSE}\n#title-block-header .description {\n    display: none;\n}\n```\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
