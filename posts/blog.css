@@ -1,0 +1,109 @@
+/* Blog listing layout */
+
+/* Hide empty author/date metadata row in the banner */
+.quarto-title-meta {
+  display: none;
+}
+
+.blog-listing {
+  margin-top: 1.5rem;
+}
+
+.blog-post-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 1.5rem 0 0;
+}
+
+.blog-post-date {
+  flex: 0 0 130px;
+  text-align: right;
+  font-size: 0.82rem;
+  color: #0F2E3D;
+  opacity: 0.65;
+  padding-top: 0.25rem;
+  line-height: 1.4;
+}
+
+.blog-post-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.blog-post-title {
+  font-family: "Phudu", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0F2E3D;
+  text-decoration: none;
+  line-height: 1.3;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.blog-post-title:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: #0F2E3D;
+}
+
+.blog-post-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.blog-post-category {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F2E3D;
+  border: 1px solid #0F2E3D;
+  border-radius: 4px;
+  padding: 0.1em 0.55em;
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.6;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.blog-post-category:hover {
+  background-color: #0F2E3D;
+  color: #E4EDDB;
+}
+
+.blog-post-category.inactive {
+  opacity: 0.35;
+}
+
+.blog-post-description {
+  font-size: 0.92rem;
+  color: #0F2E3D;
+  margin: 0;
+  line-height: 1.55;
+  opacity: 0.85;
+}
+
+.blog-post-divider {
+  flex: 0 0 100%;
+  margin: 0;
+  border: none;
+  border-top: 1px solid #0F2E3D;
+  opacity: 0.15;
+}
+
+/* Responsive: stack date above content on small screens */
+@media (max-width: 600px) {
+  .blog-post-row {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .blog-post-date {
+    flex: none;
+    text-align: left;
+  }
+}

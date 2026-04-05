@@ -1,0 +1,33 @@
+- title: "Development of the Sleep Acceptance Scale (SAS)."
+  venue: "XIX Congresso Brasileiro de Sono. Goiania, GO, Brazil."
+  month: "December 2022"
+  date: 2022-12-01
+  type: poster
+
+- title: "Network structure of acceptance of sleep difficulties and insomnia."
+  venue: "VII Congresso Clínica Psiquiátrica. São Paulo, SP, Brazil."
+  month: "March 2022"
+  date: 2022-03-01
+  type: poster
+
+- title: "A network approach of Insomnia and Dysfunctional Beliefs and
+Attitudes About Sleep."
+  venue: "VII Congresso Clínica Psiquiátrica. São Paulo, SP, Brazil."
+  month: "March 2022"
+  date: 2022-03-01
+  type: talk
+  links:
+    - name: "Slides"
+      url: "materials/vii-ccp/dbas-network_slides.html"
+
+- title: "Understanding model selection bias via simulation."
+  venue: "VI International Seminar on Statistics with R. Online."
+  month: "May 2022"
+  date: 2022-05-25
+  type: talk
+  links:
+    - name: "Slides"
+      url: "materials/vi-ser/selection-bias.html"
+    - name: "Video (in Portuguese)"
+      url: "https://www.youtube.com/live/eyd1VCAX864?si=wM5O_l7Xy3sQIqDs&t=5137"
+

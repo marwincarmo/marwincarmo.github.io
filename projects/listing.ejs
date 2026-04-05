@@ -1,0 +1,25 @@
+```{=html}
+<div class="projects-listing">
+    <% for (const project of items) { %>
+    <div class="project-entry">
+        <div class="project-logo">
+            <% if (project.url) { %>
+            <a href="<%= project.url %>" target="_blank"><img src="<%= project.logo %>" alt="<%= project.title %>" title="<%= project.title %>" /></a>
+            <% } else { %>
+            <img src="<%= project.logo %>" alt="<%= project.title %>" title="<%= project.title %>" />
+            <% } %>
+        </div>
+        <div class="project-body">
+            <p class="project-title">
+                <% if (project.url) { %>
+                <a href="<%= project.url %>" target="_blank"><%= project.title %></a>
+                <% } else { %>
+                <%= project.title %>
+                <% } %>
+            </p>
+            <p class="project-description"><%= project.description %></p>
+        </div>
+    </div>
+    <% } %>
+</div>
+```

@@ -1,0 +1,17 @@
+---
+title: "Projects"
+listing:
+  id: projects
+  contents: projects.yml
+  sort: "date desc"
+  template: listing.ejs
+title-block-banner: "#0F2E3D"
+toc: false
+page-layout: full
+format:
+  html:
+    css: projects.css
+---
+
+:::{#projects}
+:::

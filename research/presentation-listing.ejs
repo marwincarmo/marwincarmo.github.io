@@ -1,0 +1,57 @@
+```{=html}
+<div class="presentations-listing">
+<% for (const item of items) { %>
+<div class="presentation-item" data-type="<%= item.type %>">
+  <div class="presentation-date">
+    <div><%- item.month %></div>
+    <span class="presentation-badge<%= item.type === 'poster' ? ' poster' : '' %>"
+          onclick="filterPresentationType('<%= item.type %>')"
+          data-type="<%= item.type %>"><%= item.type === 'poster' ? 'Poster' : 'Talk' %></span>
+  </div>
+  <div class="presentation-content">
+    <p class="presentation-title"><%- item.title %></p>
+    <p class="presentation-venue"><%- item.venue %></p>
+    <% if (item.links && item.links.length) { %>
+    <div class="research-buttons">
+      <% for (const link of item.links) { %>
+      <a href="<%= link.url %>" class="btn-research" target="_blank" rel="noopener"><%= link.name %></a>
+      <% } %>
+    </div>
+    <% } %>
+  </div>
+</div>
+<% } %>
+</div>
+
+<script>
+(function () {
+  var activeType = null;
+
+  window.filterPresentationType = function (type) {
+    if (activeType === type) {
+      activeType = null;
+    } else {
+      activeType = type;
+    }
+
+    var items = document.querySelectorAll('.presentation-item');
+    items.forEach(function (item) {
+      if (!activeType || item.getAttribute('data-type') === activeType) {
+        item.style.display = '';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+
+    var badges = document.querySelectorAll('.presentation-badge');
+    badges.forEach(function (badge) {
+      if (!activeType || badge.getAttribute('data-type') === activeType) {
+        badge.classList.remove('inactive');
+      } else {
+        badge.classList.add('inactive');
+      }
+    });
+  };
+})();
+</script>
+```

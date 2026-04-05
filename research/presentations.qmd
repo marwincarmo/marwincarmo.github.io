@@ -1,0 +1,47 @@
+---
+title: "Presentations"
+subtitle: "Selected first-author presentations"
+title-block-banner: "#0F2E3D"
+author: ""
+toc: true
+toc-location: left
+toc-title: "Year"
+toc-depth: 2
+listing:
+  - id: pres-2025
+    contents: pres_2025.yml
+    sort: "date desc"
+    template: presentation-listing.ejs
+  - id: pres-2024
+    contents: pres_2024.yml
+    sort: "date desc"
+    template: presentation-listing.ejs
+  - id: pres-2022
+    contents: pres_2022.yml
+    sort: "date desc"
+    template: presentation-listing.ejs
+  - id: pres-2021
+    contents: pres_2021.yml
+    sort: "date desc"
+    template: presentation-listing.ejs
+page-layout: full
+format:
+  html:
+    css: research.css
+---
+
+## 2025
+
+:::{#pres-2025}
+:::
+
+## 2024
+
+:::{#pres-2024}
+:::
+
+
+## 2022
+
+:::{#pres-2022}
+:::

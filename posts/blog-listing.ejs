@@ -1,0 +1,60 @@
+```{=html}
+<div class="blog-listing">
+<% for (let i = 0; i < items.length; i++) { %>
+  <% const item = items[i]; %>
+  <div class="blog-post-row" data-categories="<%= (item.categories || []).join(',') %>">
+    <div class="blog-post-date"><%= item.date %></div>
+    <div class="blog-post-content">
+      <a href="<%- item.path %>" class="blog-post-title"><%= item.title %></a>
+      <% if (item.categories && item.categories.length > 0) { %>
+      <div class="blog-post-categories">
+        <% for (const category of item.categories) { %>
+        <span class="blog-post-category" onclick="filterBlogCategory('<%= category %>')" data-category="<%= category %>"><%= category %></span>
+        <% } %>
+      </div>
+      <% } %>
+      <% const blurb = item.description || item.subtitle; %>
+      <% if (blurb) { %>
+      <p class="blog-post-description"><%= blurb %></p>
+      <% } %>
+    </div>
+    <hr class="blog-post-divider">
+  </div>
+<% } %>
+</div>
+
+<script>
+(function () {
+  var activeCategory = null;
+
+  window.filterBlogCategory = function (category) {
+    if (activeCategory === category) {
+      // clicking the same tag again clears the filter
+      activeCategory = null;
+    } else {
+      activeCategory = category;
+    }
+
+    var rows = document.querySelectorAll('.blog-post-row');
+    rows.forEach(function (row) {
+      var cats = (row.getAttribute('data-categories') || '').split(',');
+      if (!activeCategory || cats.indexOf(activeCategory) !== -1) {
+        row.style.display = '';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+
+    // highlight the active tag across all posts
+    var tags = document.querySelectorAll('.blog-post-category');
+    tags.forEach(function (tag) {
+      if (!activeCategory || tag.getAttribute('data-category') === activeCategory) {
+        tag.classList.remove('inactive');
+      } else {
+        tag.classList.add('inactive');
+      }
+    });
+  };
+})();
+</script>
+```

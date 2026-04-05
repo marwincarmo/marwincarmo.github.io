@@ -1,0 +1,80 @@
+- title: "Beyond Average Scores: Identification of Consistent and Inconsistent Academic Achievement in Grouping Units."
+  authors: "<strong>Carmo, M.</strong>, Williams, D., & Rast, P."
+  venue: "<em>Journal of Educational and Behavioral Statistics</em>. 2026."
+  #date: 2026
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.3102/10769986261426004"
+    - name: "Code"
+      url: "https://github.com/marwincarmo/beyond_average_scores"
+
+- title: "An Exploratory Analysis and Comparison of Post-Concussion Symptom Networks in Young Adults with and without a Remote History of Concussion"
+  authors: "Ingram, E. O., <strong>Carmo, M.</strong>, Rast, P., Manderino, L., & Karr, J. E."
+  venue: |
+      <em>Archives of Clinical Neuropsychology</em>,  41(2). 2026.
+  #date: 2026
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1093/arclin/acag009"
+
+
+- title: "The Sleep Acceptance Scale (SAS): Development, psychometric properties, and applications."
+  authors: "Rafihi-Ferreira, R., <strong>Carmo, M.</strong>, Paulos-Guarnieri, L., & Pires, M. L. N."
+  venue: "<em>Behavioral Sleep Medicine</em>, 24(1), 84-96. 2026."
+  #date: 2023-01-01
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1080/15402002.2025.2555864"
+    - name: "Data & Code"
+      url: "https://osf.io/rt9k5/"
+
+- title: "Personality traits and insomnia: direct and anxiety-mediated associations."
+  authors: "Conway, B. A., <strong>Carmo, M.</strong>, Filho, H. S. L. S., Alves, M. M., Hasan, R., Toscanini, A. C., & Rafihi-Ferreira, R."
+  venue: "<em>Journal of Sleep Research</em>, 34(6), e70003. 2025."
+  #date: 2025-02-19 
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1111/jsr.70003"
+
+- title: "Psychometric examination of the Sleep Problems Acceptance Questionnaire with a Brazilian sample: Insights on validity and measurement invariance."
+  authors: "<strong>Carmo, M.</strong>, Linares, I. M. P., Paulos-Guarnieri, L., Pires, M. L. N., Bothelius, K., & Rafihi-Ferreira, R."
+  venue: "<em>Trends in Psychiatry and Psychotherapy</em>. 2025."
+  links:
+    - name: "Final version"
+      url: "http://dx.doi.org/10.47626/2237-6089-2025-1136"
+    - name: "Data & Code"
+      url: "https://osf.io/av45j/"
+      
+- title: "Acceptance and commitment therapy versus cognitive behavioral therapy for insomnia: A randomized controlled trial."
+  authors: "Rafihi-Ferreira, R., Hasan, R., Toscanini, A. C., Linares, I. M. P., Borges, D. S., Brasil, I. P., <strong>Carmo, M.</strong>, Neto, F. L., & Morin, C."
+  venue: "<em>Journal of Consulting and Clinical Psychology</em>. 92(6), 330–343. 2024."
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1037/ccp0000881"
+    - name: "Data & Code"
+      url: "https://osf.io/zs98u/"
+
+- title: "Social skills and people with disabilities: overview of Brazilian research."
+  authors: "<strong>Carmo, M.</strong>, Leme, V. B. R., Quiterio, P. L."
+  venue: "<em>Psicologia Escolar e Educacional</em>. 2024."
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1590/2175-35392024-246235-T"
+    - name: "Data & Code"
+      url: "https://osf.io/yb37w/"
+
+- title: "Cognitive and psychological factors associated with severe insomnia in Brazilian women: A cross-sectional study."
+  authors: "Rafihi-Ferreira, R., <strong>Carmo, M. M. I. B.</strong>, Bassoli, L., Hasan, R., Aizawa, I. M. I., & Toscanini, A. C."
+  venue: "<em>Psicologia: Reflexão e Crítica</em>. 35(39), 330–343. 2022."
+  #date: 2022-12-23
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1186/s41155-022-00243-x"
+
+- title: "Um estudo sobre a inclusão de pessoas com deficiência no mercado de trabalho brasileiro."
+  authors: "<strong>Carmo, M. M. I. B.</strong>, Gilla, C. G., Quiterio, P. L."
+  venue: "<em>Interação em Psicologia</em>. 24(1). 2020."
+  #date: 2022-12-23
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.5380/psi.v24i1.59972"

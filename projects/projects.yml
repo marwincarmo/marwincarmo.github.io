@@ -1,0 +1,34 @@
+- title: "Individual Variance Detection"
+  description: "<strong>ivd</strong> is an R package for random effects selection in the scale 
+  part of Mixed Effects Location Scale Modlels (MELSM). <code>ivd()</code> fits a random 
+  intercepts model with a spike-and-slab prior on the random effects of the scale.
+  The package is available on <a href='https://cran.r-project.org/web/packages/ivd/index.html'>CRAN</a>. "
+  url: https://github.com/consistentlyBetter/ivd
+  logo: images/ivd4.png
+  date: 2025-12-10
+
+- title: "Data Science projects in Python"
+  description: "This repository contains my work on guided projects from 
+  the Dataquest's <em>Data Analyst in Python</em> path."
+  url: https://github.com/marwincarmo/dataquest-projects
+  logo: images/py.jpg
+  date: 2021-19-12
+
+- title: "Brazilian Research Funding App"
+  description: "In this app I explore the open database of the National Council 
+  for Scientific and Technological Development (CNPq), a Brazilian Governmnet 
+  research funding agency. The user is able to explore 18 years of data of funding 
+  destined to students of all levels, as well as funding for research projects.
+  Note: the app is in Portuguese."
+  url: https://marwin.shinyapps.io/bolsas-cnpq/
+  logo: images/cnpq.png
+  date: 2021-11-24
+
+- title: "Measuring Psychology"
+  description: "Measuring Psychology is a global community and study group of 
+  people interest in measurement theory for psychology and psychometrics. 
+  I participated as co-creator and main administrator of this community, as well
+  as the website developer."
+  url: https://measuringpsychology.netlify.app/
+  logo: images/mplogo2.png
+  date: 2023-10-01

@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Marwin Carmo"
+  navbar:
+    title: "marwin carmo"
+    right:
+      - href: index.qmd
+        text: Home
+      - href: posts/index.qmd
+        text: Blog
+      - href: research/index.qmd
+        text: Research
+      - href: research/presentations.qmd
+        text: Presentations
+      - href: projects/index.qmd
+        text: Projects
+      - href: cv/main.pdf
+        text: CV
+      - icon: github
+        href: https://github.com/
+      # - icon: bluesky
+      #   href: https://twitter.com
+format:
+  html:
+    theme: [theme.scss]
+    css: styles.css
+    highlight-style: kate
+    code-block-bg: true
+    code-block-border-left: "#78c2ad"
+    code-fold: true
+    code-tools: false
+    fig-width: 9
+    fig-height: 6
+    fig-align: center
+resources: 
+  # - research/materials/imps2024/main.html
+  # - research/materials/imps2024/img/
+  # - research/materials/imps2024/main_files/
+  # - research/materials/cbsono21/cb_sono_poster.html
+  # - research/materials/cbsono21/cb_sono_poster_files/
+  # - research/materials/vi-ser/selection-bias.html
+  # - research/materials/vi-ser/selection-bias-files/
+  # - research/materials/vi-ser/img/
+  # - research/materials/dbas-network_slides.html
+  - research/materials/

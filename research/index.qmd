@@ -1,0 +1,41 @@
+---
+title: "Research"
+title-block-banner: "#0F2E3D"
+author: ""
+toc: true
+toc-location: left
+toc-title: "Contents"
+toc-depth: 2
+listing:
+  - id: articles
+    contents: articles.yml
+    sort: "date desc"
+    template: publication-listing.ejs
+  - id: preprints
+    contents: preprints.yml
+    sort: "date desc"
+    template: publication-listing.ejs
+  - id: chapters
+    contents: chapters.yml
+    sort: "date desc"
+    template: publication-listing.ejs
+page-layout: full
+format:
+  html:
+    css: research.css
+---
+
+## Journal Articles
+
+:::{#articles}
+:::
+
+## Preprints
+
+:::{#preprints}
+:::
+
+## Book Chapters
+
+:::{#chapters}
+:::

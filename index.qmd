@@ -1,0 +1,38 @@
+---
+title: "Marwin Carmo"
+subtitle: "PhD Student"
+image: profile.jpg 
+toc: false 
+about: 
+  template: jolla 
+  image-shape: round
+  image-width: 20em
+  links:
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/marwincarmo.bsky.social
+    - icon: github
+      text: GitHub
+      href: https://github.com/marwincarmo
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/marwincarmo
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=dlwgiroAAAAJ&hl=en
+    - icon: archive-fill
+      text: OSF
+      href: https://osf.io/tm6d3/
+    - icon: envelope-fill
+      text: Email
+      href: mailto:mmcarmo@ucdavis.edu
+format:
+  html:
+    link-external-newwindow: true
+---
+
+I am a third-year PhD student at the University of California, Davis, working with [Dr. Philippe Rast](https://rastlab.ucdavis.edu/). My research is centered around intra-individual variability and detection of heterogeneous variance components using Bayesian methods of inference and regularization. I am also interested in developing and refining tools for Bayesian Gaussian Graphical Models.
+
+A few years ago, I founded a study group focused on measurement theory in the social and behavioral sciences called [Measuring Psychology](https://measuringpsychology.netlify.app/). The group gained international attention and attracted around 250 members. As the organizer, I was in charge of facilitating our bi-weekly meetings and inviting scholars to give talks. We hosted numerous talks featuring distinguished academics in the field. Unfortunately, the group is no longer active, primarily due to my lack of time to manage it since starting my PhD. However, you can check out what we discussed [here](https://docs.google.com/spreadsheets/d/1SOlgVUkUCKVM9kD9AvtMvqsG6lbsh0Nqj9Kom5eESXw/edit?gid=0#gid=0).
+
+

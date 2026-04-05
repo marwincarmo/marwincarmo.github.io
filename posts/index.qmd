@@ -1,0 +1,19 @@
+---
+title: "Blog"
+author: ""
+listing:
+  contents: "**/*/index.qmd"
+  sort: "date desc"
+  type: custom
+  template: blog-listing.ejs
+  date-format: "MMMM D, YYYY"
+  fields: [date, title, categories, description, subtitle]
+  page-size: 36
+title-block-banner: "#0F2E3D"
+toc: false
+toc-location: right
+page-layout: full
+format:
+  html:
+    css: blog.css
+---

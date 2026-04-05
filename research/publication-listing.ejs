@@ -1,0 +1,18 @@
+```{=html}
+<div class="publications-listing">
+<% for (const item of items) { %>
+<div class="research-item">
+  <p class="research-title"><%- item.title %></p>
+  <% if (item.authors) { %><p class="research-authors"><%= item.authors %></p><% } %>
+  <p class="research-venue"><%= item.venue %></p>
+  <% if (item.links && item.links.length) { %>
+  <div class="research-buttons">
+    <% for (const link of item.links) { %>
+    <a href="<%= link.url %>" class="btn-research" target="_blank" rel="noopener"><%= link.name %></a>
+    <% } %>
+  </div>
+  <% } %>
+</div>
+<% } %>
+</div>
+```

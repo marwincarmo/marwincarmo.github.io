@@ -1,0 +1,65 @@
+.projects-listing .project-entry {
+    display: flex;
+    flex-direction: row;
+    line-height: 1.3;
+    margin-bottom: 2.5em;
+    column-gap: 1.25em;
+    align-items: flex-start;
+}
+
+.projects-listing .project-logo {
+    flex: 0 0 140px;
+}
+
+.projects-listing .project-logo img {
+    width: 100%;
+    /*border-radius: 6px;
+    display: block;
+    transition: opacity 0.15s;*/
+}
+
+.projects-listing .project-logo img:hover {
+    opacity: 0.85;
+}
+
+.projects-listing .project-body {
+    flex: 1 1 auto;
+    padding-top: 0.2em;
+}
+
+.projects-listing .project-title {
+    font-family: "Phudu", sans-serif;
+    font-weight: 600;
+    font-size: 1.35em;
+    margin-bottom: 0.4em;
+}
+
+.projects-listing .project-title a {
+    color: #0F2E3D;
+    text-decoration: none;
+}
+
+.projects-listing .project-title a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.projects-listing .project-description {
+    font-size: 1em;
+    color: #0F2E3D;
+    opacity: 0.85;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .projects-listing .project-entry {
+        flex-direction: column;
+    }
+
+    .projects-listing .project-logo {
+        flex: none;
+        width: 120px;
+    }
+}
