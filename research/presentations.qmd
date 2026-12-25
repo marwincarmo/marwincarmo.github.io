@@ -8,6 +8,10 @@ toc-location: left
 toc-title: "Year"
 toc-depth: 2
 listing:
+  - id: pres-2026
+    contents: pres_2026.yml
+    sort: "date desc"
+    template: presentation-listing.ejs
   - id: pres-2025
     contents: pres_2025.yml
     sort: "date desc"
@@ -29,6 +33,11 @@ format:
   html:
     css: research.css
 ---
+
+## 2026
+
+:::{#pres-2026}
+:::
 
 ## 2025
 

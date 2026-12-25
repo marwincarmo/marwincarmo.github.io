@@ -11,10 +11,10 @@ listing:
     contents: articles.yml
     sort: "date desc"
     template: publication-listing.ejs
-  - id: preprints
-    contents: preprints.yml
-    sort: "date desc"
-    template: publication-listing.ejs
+  # - id: preprints
+  #   contents: preprints.yml
+  #   sort: "date desc"
+  #   template: publication-listing.ejs
   - id: chapters
     contents: chapters.yml
     sort: "date desc"

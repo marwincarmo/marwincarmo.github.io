@@ -1,3 +1,12 @@
+- title: "An Intrapersonal Network Approach to Acute Symptom Dynamics After Sport-Related Concussion"
+  authors: "Ingram, E. O., <strong>Carmo, M.</strong>, Rast, P., Manderino, L., & Karr, J. E."
+  venue: |
+      <em>Sports Medicine</em>. 2026.
+  #date: 2026
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1007/s40279-026-02583-5"
+
 - title: "Beyond Average Scores: Identification of Consistent and Inconsistent Academic Achievement in Grouping Units."
   authors: "<strong>Carmo, M.</strong>, Williams, D., & Rast, P."
   venue: "<em>Journal of Educational and Behavioral Statistics</em>. 2026."
@@ -7,6 +16,16 @@
       url: "https://doi.org/10.3102/10769986261426004"
     - name: "Code"
       url: "https://github.com/marwincarmo/beyond_average_scores"
+      
+- title: "The network of dysfunctional beliefs about sleep: a structural re-analysis of the DBAS-16."
+  authors: "<strong>Carmo, M.</strong>, Morin, C. M., Hasan, R., Toscanini, A. C., Rafihi-Ferreira, R."
+  venue: "<em>Behavioral Sleep Medicine </em>. 2026."
+  #date: 2026-07-31
+  links:
+    - name: "Final version"
+      url: "https://doi.org/10.1080/15402002.2026.2711286"
+    - name: "Code & Data"
+      url: "https://osf.io/qcbwn/"
 
 - title: "An Exploratory Analysis and Comparison of Post-Concussion Symptom Networks in Young Adults with and without a Remote History of Concussion"
   authors: "Ingram, E. O., <strong>Carmo, M.</strong>, Rast, P., Manderino, L., & Karr, J. E."

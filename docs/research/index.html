@@ -104,34 +104,6 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-preprints .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-authors','listing-venue','listing-date','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
-      
-      searchColumns: ["listing-title","listing-authors","listing-venue","listing-date","listing-links"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-preprints'] = new List('listing-preprints', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-chapters .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -299,6 +271,20 @@ window.Quarto = {
 <div class="publications-listing">
 
 <div class="research-item">
+  <p class="research-title">An Intrapersonal Network Approach to Acute Symptom Dynamics After Sport-Related Concussion</p>
+  <p class="research-authors">Ingram, E. O., <strong>Carmo, M.</strong>, Rast, P., Manderino, L., &amp; Karr, J. E.</p>
+  <p class="research-venue"><em>Sports Medicine</em>. 2026.
+</p>
+  
+  <div class="research-buttons">
+    
+    <a href="https://doi.org/10.1007/s40279-026-02583-5" class="btn-research" target="_blank" rel="noopener">Final version</a>
+    
+  </div>
+  
+</div>
+
+<div class="research-item">
   <p class="research-title">Beyond Average Scores: Identification of Consistent and Inconsistent Academic Achievement in Grouping Units.</p>
   <p class="research-authors"><strong>Carmo, M.</strong>, Williams, D., &amp; Rast, P.</p>
   <p class="research-venue"><em>Journal of Educational and Behavioral Statistics</em>. 2026.</p>
@@ -308,6 +294,21 @@ window.Quarto = {
     <a href="https://doi.org/10.3102/10769986261426004" class="btn-research" target="_blank" rel="noopener">Final version</a>
     
     <a href="https://github.com/marwincarmo/beyond_average_scores" class="btn-research" target="_blank" rel="noopener">Code</a>
+    
+  </div>
+  
+</div>
+
+<div class="research-item">
+  <p class="research-title">The network of dysfunctional beliefs about sleep: a structural re-analysis of the DBAS-16.</p>
+  <p class="research-authors"><strong>Carmo, M.</strong>, Morin, C. M., Hasan, R., Toscanini, A. C., Rafihi-Ferreira, R.</p>
+  <p class="research-venue"><em>Behavioral Sleep Medicine </em>. 2026.</p>
+  
+  <div class="research-buttons">
+    
+    <a href="https://doi.org/10.1080/15402002.2026.2711286" class="btn-research" target="_blank" rel="noopener">Final version</a>
+    
+    <a href="https://osf.io/qcbwn/" class="btn-research" target="_blank" rel="noopener">Code &amp; Data</a>
     
   </div>
   
@@ -432,26 +433,8 @@ window.Quarto = {
 </section>
 <section id="preprints" class="level2">
 <h2 class="anchored" data-anchor-id="preprints">Preprints</h2>
-<div id="listing-preprints" class="quarto-listing quarto-listing-container-custom">
-<div class="publications-listing">
+<div id="preprints">
 
-<div class="research-item">
-  <p class="research-title">The network of dysfunctional beliefs about sleep: a structural re-analysis of the DBAS-16.</p>
-  <p class="research-authors"><strong>Carmo, M.</strong>, Morin, C. M., Hasan, R., Toscanini, A. C., Rafihi-Ferreira, R.</p>
-  <p class="research-venue"><em>PsyArXiv</em>. 2024.</p>
-  
-  <div class="research-buttons">
-    
-    <a href="https://doi.org/10.31234/osf.io/6vuf3" class="btn-research" target="_blank" rel="noopener">Preprint</a>
-    
-    <a href="https://osf.io/qcbwn/" class="btn-research" target="_blank" rel="noopener">Code &amp; Data</a>
-    
-  </div>
-  
-</div>
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="book-chapters" class="level2">
